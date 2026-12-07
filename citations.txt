@@ -1,0 +1,403 @@
+The Hoop Headquarters - Source Citations
+
+1. NOVA ITD 110 CSS Design Template assignment.
+
+   Used as a reference for the website's HTML structure,
+   navigation, design tokens, and responsive layout.
+
+2. OpenAI ChatGPT (2026).
+
+   Used to assist with HTML and CSS development,
+   page navigation, contact form, and interactive
+   basketball position cards.
+
+3. OpenAI ChatGPT (2026).
+
+   Additional assistance with basketball terminology,
+   educational page content, responsive navigation,
+   and accessibility improvements.
+
+4. OpenAI Image Generation (2026).
+
+   Used to create four basketball images for my cards:
+   basketball-hero.png, rules.png, positions.png,
+   and skills.png. These images were generated
+   specifically for The Hoop Headquarters website.
+
+5. Dr. Jules Gilliam - HTML/CSS Virtual Playground
+   Component Library.
+   https://drjulsgilliam.github.io/HTML-CSS-Visual-Playground/component-library.html
+
+   Used as a reference for website components,
+   layout ideas, and HTML/CSS styling.
+
+6. OpenAI ChatGPT (2026).
+
+   Used to assist with the bouncing basketball cursor
+   on all three homepage learning card buttons.
+
+   Prompt: How can I make a basketball replace the
+   cursor and bounce when hovering over the buttons?
+
+   What I changed: Added and tested the animation
+   in css/style.css and js/script.js.
+
+   What I learned: CSS controls the bouncing animation,
+   while JavaScript tracks the mouse position and
+   controls when the basketball appears.
+
+7. OpenAI ChatGPT (2026).
+   Date: November 23, 2026.
+
+   Used to improve the design and interactivity
+   of the About page.
+
+   Prompt: Help improve the visual design and
+   interactivity of the About page for The Hoop
+   Headquarters.
+
+   What I changed: Added a responsive profile picture
+   layout, three basketball information cards, section
+   headings, an interactive basketball terminology
+   accordion, and keyboard focus indicators.
+
+   What I learned: HTML details and summary elements
+   can create interactive content without JavaScript.
+   I also learned how CSS grids and pseudo-elements
+   can improve the layout and appearance of a website.
+
+8. OpenAI ChatGPT (2026).
+   Date: November 23, 2026.
+
+   Used to develop the Additional Resources and
+   Get in Touch sections.
+
+   Prompt: Help me add additional basketball resources
+   and contact information without distracting from
+   the main content.
+
+   What I changed: Added external basketball links,
+   a link to my Gallery page, an email link, and a
+   responsive two-column layout. I tested all four
+   links.
+
+   What I learned: I learned how to use mailto links
+   and organize additional information into a
+   responsive layout.
+
+9. OpenAI ChatGPT (2026).
+
+   Used to assist with documenting my About page code.
+
+   Prompt: Help me add comments explaining the
+   AI-assisted HTML and CSS in plain language.
+
+   What I changed: Added comments throughout the
+   About page HTML and CSS and validated both
+   files again.
+
+   What I learned: Comments help explain what the
+   code does without changing the appearance or
+   functionality of the website.
+
+10. NBA Official Website.
+    https://www.nba.com/
+
+    Included as an additional basketball learning
+    resource.
+
+11. USA Basketball.
+    https://www.usab.com/
+
+    Included as an additional basketball learning
+    resource.
+
+12. OpenAI ChatGPT Image Generation (2026).
+    Date: November 30, 2026.
+
+    Used to create six historical basketball
+    illustrations for the Gallery page.
+
+    Images/ Image prompts:
+
+    era-1891.png
+    Create a picture representing the beginning of
+    basketball in 1891. Include an old picture of
+    people playing basketball in a gym. Title it
+    "The Birth of Basketball."
+
+    era-1950.png
+    Do the same thing for the 1950s, but use a
+    black and white picture of a basketball game
+    from that time period. Title it "A Growing Game."
+    Keep the same colors and layout.
+
+    era-1970.png
+    For the 1970s, use a picture of Dr. J in his
+    Philadelphia 76ers uniform with a basketball.
+    Title it 'The "New Era"' and keep the same
+    design as the previous two pictures.
+
+    era-1990.png
+    For the 1990s, use a picture of Michael Jordan
+    in his red Chicago Bulls uniform. Title it
+    "A Global Game." Keep everything else consistent
+    with the other pictures.
+
+    era-2000.png
+    For the 2000s, use a picture of LeBron James
+    in his Cleveland Cavaliers uniform. Change
+    the title to "The Era of King James."
+
+    era-2020.png
+    For the 2020s, use a picture of Anthony Edwards
+    in his Minnesota Timberwolves uniform with a
+    basketball. Title it "The Modern Game." Make
+    sure it matches the rest of the pictures.
+
+13. Microsoft PowerPoint (2026).
+    Date: November 30, 2026.
+
+    Original student-created graphics.
+
+    I personally designed and created six basketball
+    court graphics using shapes, lines, circles,
+    text, and colors in Microsoft PowerPoint.
+
+    Images:
+    - bball.PNG
+    - bball_pg.PNG
+    - bball_sg.PNG
+    - bball_sf.PNG
+    - bball_pf.PNG
+    - bball_c.PNG
+
+    ChatGPT provided instructional guidance only.
+    All six graphics were created by me.
+
+    What I changed: Created a basketball court,
+    added the five basketball positions, duplicated
+    the original slide, and changed the player
+    colors to highlight each individual position.
+
+    What I learned: I learned how to create original
+    graphics using PowerPoint shapes and export
+    them as images for my website.
+
+    Original PowerPoint: bball_positions.pptx
+
+14. OpenAI ChatGPT (2026).
+    Date: November 30, 2026.
+
+    Used to assist with the Gallery page layout
+    and interactive image features.
+
+    Prompt summary: Help me create a responsive
+    basketball gallery with captions, hover effects,
+    and images that enlarge when clicked.
+
+    What I changed: Added twelve images, captions,
+    alternative text, responsive grids, and
+    individual lightboxes. I removed the old
+    basketball position cards and court diagram
+    because my new graphics replaced them.
+
+    What I learned: I learned how the CSS target
+    selector allows images to enlarge without
+    JavaScript and how existing CSS classes can
+    be reused for multiple sections.
+
+15. OpenAI ChatGPT (2026).
+    Date: November 30, 2026.
+
+    Used to assist with adding ordered and
+    unordered lists to the Gallery page.
+
+    Prompt summary: Add basketball-related ordered
+    and unordered lists that match my website design.
+
+    What I changed: Added a numbered list of the
+    five basketball positions and a bulleted list
+    of essential basketball skills. Added CSS to
+    display the lists side by side on larger screens
+    and stack them on smaller screens.
+
+    What I learned: I learned when to use ordered
+    and unordered lists and how to style them
+    using a responsive CSS grid.
+
+16. Microsoft PowerPoint (2026).
+    Date: December 4, 2026.
+
+    Original student-created instructional video.
+
+    Video: basketball_positions.mp4
+
+    I created a presentation explaining the five
+    basketball positions using my original court
+    graphics. I recorded my own narration and
+    exported the presentation as an MP4 video.
+
+    What I learned: I learned how to record
+    narration in PowerPoint and export a
+    presentation as a video.
+
+17. OpenAI ChatGPT (2026).
+    Date: December 4, 2026.
+
+    Used to assist with adding my original video
+    and closed captions to the Media page.
+
+    Prompt summary: Help me add my video to the
+    Media page and create closed captions using
+    the transcript from my recording.
+
+    What I changed: Added an HTML5 video player,
+    playback controls, a WebVTT caption file,
+    and responsive video styling.
+
+    What I learned: I learned how the video,
+    source, and track elements work together
+    to make videos accessible.
+
+18. OpenAI ChatGPT (2026).
+    Date: December 4, 2026.
+
+    Used to improve the layout and interactivity
+    of the Media page.
+
+    Prompt summary: Help me add ordered and
+    unordered lists, hover effects, and an
+    image that enlarges when clicked.
+
+    What I changed: Added a learning guide,
+    keyboard focus indicators, hover effects,
+    and a lightbox using my original court graphic.
+
+    What I learned: I learned how to reuse
+    existing CSS classes on different pages.
+
+19. OpenAI ChatGPT (2026).
+    Date: December 4, 2026.
+
+    Used to assist with adding light and dark
+    mode for accessibility.
+
+    Prompt summary: Help me add a light and dark
+    mode option that works throughout my website.
+
+    What I changed: Added dark mode colors to
+    css/style.css and a theme toggle to
+    js/script.js. Tested both modes on desktop
+    and mobile devices.
+
+    What I learned: I learned how CSS variables,
+    JavaScript, and localStorage can work together
+    to change and remember a visitor's preferred
+    website appearance.
+
+   20. OpenAI ChatGPT (2026).
+    Date: December 6, 2026.
+
+    Used to assist with the Contact page content
+    and interactive accordion.
+
+    Prompt summary: Help me develop an interactive
+    Contact page that matches my existing website
+    design and meets the assignment requirements.
+
+    What I changed: Added three expandable sections
+    explaining basketball rules, player positions,
+    and basketball IQ. Reused the existing accordion
+    styling from my About page.
+
+    What I learned: I learned how to reuse existing
+    HTML elements and CSS classes to maintain a
+    consistent design throughout my website.
+
+21. Formspree.
+    https://formspree.io/
+    Date Accessed: December 6, 2026.
+
+    Used to process contact form submissions
+    without requiring a separate backend server.
+
+    What I changed: Replaced the original mailto
+    form with a Formspree form that accepts visitor
+    names, email addresses, and messages.
+
+    What I learned: I learned how an external
+    form processing service can receive submissions
+    from a static website.
+
+22. OpenAI ChatGPT (2026).
+    Date: December 6, 2026.
+
+    Used to assist with integrating Formspree
+    and improving contact form accessibility.
+
+    Prompt summary: Help me create a working
+    contact form with required fields and
+    submission confirmation.
+
+    What I changed: Added the Formspree endpoint,
+    required form fields, descriptive labels,
+    email validation, and autocomplete attributes.
+    Tested form submission and keyboard navigation.
+
+    What I learned: I learned how HTML form
+    attributes provide built-in validation and
+    improve accessibility.
+
+23. Jr. NBA / Jr. WNBA.
+    Fundamentals of Dribbling.
+    Featuring Isiah Thomas.
+    https://www.youtube.com/watch?v=BnvGa0I8bMc
+
+    Used as an instructional resource for the
+    Dribbling card on the Media page.
+
+24. Jr. NBA.
+    Fundamentals of Shooting.
+    Featuring Allan Houston.
+    https://jr.nba.com/video/fundamentals-of-shooting/
+
+    Used as an instructional resource for the
+    Shooting card on the Media page.
+
+25. Sikana Education.
+    The Two-Handed Pass: Chest and Bounce.
+    https://www.sikana.tv/en/sport/learn-to-play-basketball/learn-how-two-handed-pass
+
+    Used as an instructional resource for the
+    Passing card on the Media page.
+
+26. Jr. NBA / Jr. WNBA.
+    Fundamentals of a Defensive Stance.
+    Featuring Darren Erman.
+    https://www.youtube.com/watch?v=4A6KqSJX8Ek
+
+    Used as an instructional resource for the
+    Defense card on the Media page.
+
+27. OpenAI ChatGPT (2026).
+    Date: December 7, 2026.
+
+    Used to assist with revisions based on
+    instructor feedback from Capstone 4.
+
+    Prompts: Find them for me.
+    Help me address the instructor's feedback.
+    (Second prompt summarized.)
+
+    What I changed: Replaced general YouTube
+    search links with specific instructional
+    video links, added creator credits, updated
+    the footer author credit, and standardized
+    Media page section spacing using the existing
+    --space-lg CSS variable.
+
+    What I learned: I learned the importance of
+    crediting external instructional resources
+    and reusing existing design system variables
+    to maintain consistent website spacing. 

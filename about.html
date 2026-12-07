@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> About | The Hoop Headquarters</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- Capstone homepage adapted from the CSS Design Template -->
+    <header class="site-header">
+        <div class="container site-header__inner">
+
+            <a href="index.html" class="logo">
+                <span class="logo__text">The Hoop Headquarters</span>
+            </a>
+
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav"
+                aria-label="Open menu">
+                <span class="menu-toggle__bar"></span>
+                <span class="menu-toggle__bar"></span>
+            </button>
+
+            <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+                <ul class="cluster">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html" aria-current="page">About</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="media.html">Media</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+
+        </div>
+    </header>
+    <main>
+
+        <!-- AI assistance: ChatGPT (OpenAI), November 23, 2026.
+     Helped me organize my introduction and profile picture. -->
+
+        <!-- Gives my introduction a dark background. -->
+        <section class="section section--dark">
+
+            <!-- Keeps my picture and introduction together. -->
+            <div class="container about-intro">
+
+                <!-- Holds the information about me. -->
+                <div class="about-intro__text">
+
+                    <!-- Introduces me as the creator of the website. -->
+                    <p class="eyebrow">MEET THE CREATOR</p>
+
+                    <!-- Main heading for my About page. -->
+                    <h1>Behind the Game</h1>
+
+                    <!-- Explains my military and healthcare background. -->
+                    <p>I spent over 10 years serving in the U.S. Army as a Combat Medic and Flight Medic. After leaving
+                        the military, I continued working in healthcare before deciding to pursue a career in
+                        information technology.</p>
+
+                    <!-- Explains what I am currently studying. -->
+                    <p>I am currently studying Information Systems Technology at Northern Virginia Community College
+                        while finishing my bachelor's degree in Psychology at George Mason University.</p>
+
+                    <!-- Explains why I decided to create this website. -->
+                    <p>Basketball has always been one of my favorite sports. I created The Hoop Headquarters to combine
+                        my interest in technology with my passion for basketball and provide a place where people can
+                        learn the game, understand its rules, and develop their basketball knowledge.</p>
+                </div>
+
+                <!-- Displays my picture and describes it for people who cannot see it. -->
+                <img src="images/about-profile.jpg" class="about-profile"
+                    alt="Me holding my Alpha Kappa Delta Sociology Honor Society certificate at George Mason University">
+            </div>
+        </section>
+        <section class="section">
+            <div class="container">
+                <!-- AI assistance: ChatGPT (OpenAI), November 23, 2026.
+     Helped me organize my basketball information cards. -->
+
+                <!-- Keeps the section heading and introduction together. -->
+                <div class="about-section-heading">
+
+                    <!-- Introduces the basketball fundamentals section. -->
+                    <p class="eyebrow">BASKETBALL FUNDAMENTALS</p>
+
+                    <!-- Main heading for this section. -->
+                    <h2>About Basketball</h2>
+
+                    <!-- Explains what visitors will learn. -->
+                    <p class="lead">Learn where basketball started, how it works, and the basic rules of the game.</p>
+                </div>
+
+                <!-- Keeps all three cards together so CSS can line them up. -->
+                <div class="about-grid">
+
+                    <!-- Creates the first information card. -->
+                    <article class="about-card">
+
+                        <!-- Adds a decorative icon that screen readers can skip. -->
+                        <span class="about-card__icon" aria-hidden="true">📜</span>
+
+                        <!-- Gives the first card its heading. -->
+                        <h3>History of Basketball</h3>
+
+                        <!-- Explains how basketball got started. -->
+                        <p>Basketball was invented in 1891 by James Naismith in Springfield, Massachusetts. The game
+                            began with peach baskets and has grown into a popular sport played around the world.</p>
+                    </article>
+
+                    <!-- Creates the second information card. -->
+                    <article class="about-card">
+
+                        <!-- Adds an icon representing the rules. -->
+                        <span class="about-card__icon" aria-hidden="true">📋</span>
+
+                        <!-- Gives the second card its heading. -->
+                        <h3>Basic Rules</h3>
+
+                        <!-- Explains the basic rules and common violations. -->
+                        <p>Two teams compete to score points by shooting the basketball through the opposing team's
+                            hoop. Players move the ball by dribbling or passing. Common violations include traveling,
+                            double dribbling, and stepping out of bounds.</p>
+                    </article>
+
+                    <!-- Creates the third information card. -->
+                    <article class="about-card">
+
+                        <!-- Adds an icon representing scoring. -->
+                        <span class="about-card__icon" aria-hidden="true">🎯</span>
+
+                        <!-- Gives the third card its heading. -->
+                        <h3>How Scoring Works</h3>
+
+                        <!-- Explains how many points each type of shot is worth. -->
+                        <p>A free throw is worth one point. A regular field goal is worth two points, while a shot made
+                            from beyond the three-point line is worth three points.</p>
+                    </article>
+
+                </div>
+
+                <!-- AI assistance: ChatGPT (OpenAI), November 23, 2026.
+     Helped me create an interactive list of basketball terms. -->
+
+                <!-- Keeps the terminology heading and introduction together. -->
+                <div class="about-section-heading">
+
+                    <!-- Introduces the terminology section. -->
+                    <p class="eyebrow">KNOW THE GAME</p>
+
+                    <!-- Heading for the basketball terms. -->
+                    <h3>Common Basketball Terms</h3>
+
+                    <!-- Tells visitors how to use this section. -->
+                    <p class="lead">Select a term to learn what it means.</p>
+                </div>
+
+                <!-- Groups all of the expandable basketball terms. -->
+                <div class="terms-accordion">
+
+                    <!-- Creates an expandable box for assists. -->
+                    
+                 class="term-item">
+
+                        <!-- Displays the clickable term. -->
+                        <summary>Assist</summary>
+
+                        <!-- Displays the definition when opened. -->
+                        <p>A pass that directly leads to a made basket by a teammate.</p>
+                    </details>
+
+                    <!-- Creates an expandable box for rebounds. -->
+                    <details class="term-item">
+
+                        <!-- Displays the clickable term. -->
+                        <summary>Rebound</summary>
+
+                        <!-- Explains what a rebound is. -->
+                        <p>Gaining possession of the ball after a missed shot.</p>
+                    </details>
+
+                    <!-- Creates an expandable box for steals. -->
+                    <details class="term-item">
+
+                        <!-- Displays the clickable term. -->
+                        <summary>Steal</summary>
+
+                        <!-- Explains what a steal is. -->
+                        <p>Taking the ball away from an opponent or intercepting an opponent's pass.</p>
+                    </details>
+
+                    <!-- Creates an expandable box for blocks. -->
+                    <details class="term-item">
+
+                        <!-- Displays the clickable term. -->
+                        <summary>Block</summary>
+
+                        <!-- Explains what a block is. -->
+                        <p>Deflecting an opponent's shot attempt.</p>
+                    </details>
+
+                    <!-- Creates an expandable box for turnovers. -->
+                    <details class="term-item">
+
+                        <!-- Displays the clickable term. -->
+                        <summary>Turnover</summary>
+
+                        <!-- Explains what a turnover is. -->
+                        <p>Losing possession of the basketball.</p>
+                    </details>
+
+                </div>
+            </div>
+        </section>
+        <!-- AI assistance: ChatGPT (OpenAI), November 23, 2026.
+     Helped me organize additional resources and contact information. -->
+
+        <!-- Creates a separate section for additional resources. -->
+        <section class="section about-resources">
+
+            <!-- Arranges the resources and contact information into columns. -->
+            <div class="container resources-grid">
+
+                <!-- Holds the basketball resource links. -->
+                <div class="resources-links">
+
+                    <!-- Heading for the resource links. -->
+                    <h2>Additional Resources</h2>
+
+                    <!-- Encourages visitors to continue learning. -->
+                    <p>Continue exploring the game.</p>
+
+                    <!-- Organizes the links into a list. -->
+                    <ul>
+
+                        <!-- Takes visitors to the official NBA website. -->
+                        <li><a href="https://www.nba.com/">NBA Official Website</a></li>
+
+                        <!-- Takes visitors to the USA Basketball website. -->
+                        <li><a href="https://www.usab.com/">USA Basketball</a></li>
+
+                        <!-- Takes visitors to my Gallery page. -->
+                        <li><a href="gallery.html">Explore Our Gallery</a></li>
+                    </ul>
+                </div>
+
+                <!-- Holds my contact information. -->
+                <div class="resources-contact">
+
+                    <!-- Heading for the contact section. -->
+                    <h2>Get in Touch</h2>
+
+                    <!-- Encourages visitors to provide feedback. -->
+                    <p>Have questions, suggestions, or feedback?</p>
+
+                    <!-- Opens the visitor's email application with my email address. -->
+                    <a href="mailto:chp2106@email.vccs.edu">✉ Email Me!</a>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer adapted from the professor's Finished Site -->
+    <footer class="site-footer">
+        <div class="container footer__grid">
+
+            <div class="footer__brand stack">
+                <a href="index.html" class="logo footer__logo">
+                    The Hoop Headquarters
+                </a>
+                <p>Learn the game. Love the game.</p>
+            </div>
+
+            <nav class="footer__links" aria-label="Footer navigation">
+                <p class="footer__heading">Explore</p>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="media.html">Media</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+
+        </div>
+
+        <div class="container footer__bottom">
+            <!-- AI-assisted: ChatGPT (OpenAI), December 7, 2026.
+     Prompt summary: Address instructor feedback.
+     Added my name to the footer to match the
+     author credit on the Media page.
+     See citation 27 in citations.txt. -->
+            <p>&copy; 2026 The Hoop Headquarters | Charles Payne | ITD 110</p>
+            <a href="#" class="to-top" aria-label="Back to top">
+                <span aria-hidden="true">&uarr;</span>
+            </a>
+        </div>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+
+</html>

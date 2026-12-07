@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Gallery | The Hoop Headquarters</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- Capstone homepage adapted from the CSS Design Template -->
+    <header class="site-header">
+        <div class="container site-header__inner">
+
+            <a href="index.html" class="logo">
+                <span class="logo__text">The Hoop Headquarters</span>
+            </a>
+
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav"
+                aria-label="Open menu">
+                <span class="menu-toggle__bar"></span>
+                <span class="menu-toggle__bar"></span>
+            </button>
+
+            <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+                <ul class="cluster">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="gallery.html" aria-current="page">Gallery</a></li>
+                    <li><a href="media.html">Media</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+
+        </div>
+    </header>
+
+
+
+    <main>
+        <section class="section">
+            <div class="container">
+                <h1>Basketball Gallery</h1>
+                <p class="lead">Explore the history of basketball, court layouts, and the five positions that make up a
+                    team.</p>
+
+
+                <!-- AI-assisted gallery structure and AI-generated historical images.
+     OpenAI ChatGPT, November 30, 2026.
+     Individual reconstructed image prompts are
+     documented in citation 12 of citations.txt.
+     Historical descriptions and AI-generated
+     labels were added based on instructor feedback. -->
+                <section class="history-gallery" aria-labelledby="history-heading">
+
+                    <h2 id="history-heading">Basketball Through the Eras</h2>
+
+                    <p>From peach baskets to packed arenas, take a look at how
+                        basketball has evolved throughout history.</p>
+
+                    <div class="era-grid">
+
+                        <figure class="era-card">
+                            <!-- Tool: OpenAI ChatGPT Image Generation
+     Date: November 30, 2026
+     Prompt summary: Create an illustration of early
+     basketball in 1891 using peach baskets in a gym. -->
+                            <a href="#lightbox-1891">
+                                <img src="images/era-1891.png"
+                                    alt="Illustration of early basketball being played in a gym with peach baskets"
+                                    loading="lazy">
+                            </a>
+                            <figcaption>1891 — The Birth of Basketball (AI-generated)<span class="era-description">James
+                                    Naismith invented basketball in Springfield, Massachusetts, using two peach baskets
+                                    and 13 original rules.</span></figcaption>
+                        </figure>
+                        <figure class="era-card">
+                            <!-- Tool: OpenAI ChatGPT Image Generation
+     Date: November 30, 2026
+     Prompt summary: Illustrate a 1950s basketball
+     game in a vintage gymnasium. -->
+                            <a href="#lightbox-1950">
+                                <img src="images/era-1950.png" alt="Vintage illustration of a 1950s basketball game"
+                                    loading="lazy">
+                            </a>
+                            <figcaption>1950s — A Growing Game (AI-generated)<span class="era-description">Basketball
+                                    became popular across the United States as professional leagues and college
+                                    basketball attracted larger audiences.</span></figcaption>
+                        </figure>
+
+                        <figure class="era-card">
+                            <!-- Tool: OpenAI ChatGPT Image Generation
+     Date: November 30, 2026
+     Prompt summary: Create a historical basketball
+     illustration featuring Julius Erving in the 1970s. -->
+                            <a href="#lightbox-1970">
+                                <img src="images/era-1970.png" alt="Historical graphic featuring Julius Erving"
+                                    loading="lazy">
+                            </a>
+                            <figcaption>1970s — The New Era (AI-generated)<span class="era-description">The NBA and ABA
+                                    merged in 1976. Julius Erving helped popularize an exciting, high-flying style of
+                                    play.</span></figcaption>
+                        </figure>
+
+                        <figure class="era-card">
+                            <!-- Tool: OpenAI ChatGPT Image Generation
+     Date: November 30, 2026
+     Prompt summary: Create a basketball illustration
+     featuring Michael Jordan during the 1990s. -->
+                            <a href="#lightbox-1990">
+                                <img src="images/era-1990.png" alt="Historical graphic featuring Michael Jordan"
+                                    loading="lazy">
+                            </a>
+                            <figcaption>1990s — A Global Game (AI-generated)<span class="era-description">Michael Jordan
+                                    and the Chicago Bulls helped turn basketball into a global phenomenon and introduced
+                                    sneaker and streetball culture.</span></figcaption>
+                        </figure>
+
+                        <figure class="era-card">
+                            <!-- Tool: OpenAI ChatGPT Image Generation
+     Date: November 30, 2026
+     Prompt summary: Create a basketball illustration
+     featuring LeBron James during his early career
+     with the Cleveland Cavaliers. -->
+                            <a href="#lightbox-2000">
+                                <img src="images/era-2000.png" alt="Historical graphic featuring LeBron James"
+                                    loading="lazy">
+                            </a>
+                            <figcaption>2000s — The Era of King James (AI-generated)<span class="era-description">LeBron
+                                    James entered the NBA in 2003, ushering in a new era of basketball with his
+                                    unmatched combination of size, athleticism, skill and basketball IQ.</span>
+                            </figcaption>
+                        </figure>
+
+                        <figure class="era-card">
+                            <!-- Tool: OpenAI ChatGPT Image Generation
+     Date: November 30, 2026
+     Prompt summary: Create a modern basketball
+     illustration featuring Anthony Edwards in
+     his Minnesota Timberwolves uniform. -->
+                            <a href="#lightbox-2020">
+                                <img src="images/era-2020.png" alt="Historical graphic featuring Anthony Edwards"
+                                    loading="lazy">
+                            </a>
+                            <figcaption>2020s — The Modern Game (AI-generated)<span class="era-description">Anthony
+                                    Edwards represents a new generation of freakish athletes, shaped by modern
+                                    three-point shooting, speed and agility.</span></figcaption>
+                        </figure>
+
+                    </div>
+                    <!-- AI-assisted CSS-only lightbox using the target selector -->
+
+                    <div class="lightbox" id="lightbox-1891">
+                        <a href="#history-heading" class="lightbox-close" aria-label="Close enlarged image">&times;</a>
+                        <img src="images/era-1891.png" alt="1891 — The Birth of Basketball">
+                    </div>
+
+                    <div class="lightbox" id="lightbox-1950">
+                        <a href="#history-heading" class="lightbox-close" aria-label="Close enlarged image">&times;</a>
+                        <img src="images/era-1950.png" alt="1950s — A Growing Game">
+                    </div>
+
+                    <div class="lightbox" id="lightbox-1970">
+                        <a href="#history-heading" class="lightbox-close" aria-label="Close enlarged image">&times;</a>
+                        <img src="images/era-1970.png" alt="1970s — The New Era">
+                    </div>
+
+                    <div class="lightbox" id="lightbox-1990">
+                        <a href="#history-heading" class="lightbox-close" aria-label="Close enlarged image">&times;</a>
+                        <img src="images/era-1990.png" alt="1990s — A Global Game">
+                    </div>
+
+                    <div class="lightbox" id="lightbox-2000">
+                        <a href="#history-heading" class="lightbox-close" aria-label="Close enlarged image">&times;</a>
+                        <img src="images/era-2000.png" alt="2000s — The Era of King James">
+                    </div>
+
+                    <div class="lightbox" id="lightbox-2020">
+                        <a href="#history-heading" class="lightbox-close" aria-label="Close enlarged image">&times;</a>
+                        <img src="images/era-2020.png" alt="2020s — The Modern Game">
+                    </div>
+
+                </section>
+                <!-- Original basketball position graphics created in PowerPoint -->
+                <section class="history-gallery" aria-labelledby="playbook-heading">
+
+                    <h2 id="playbook-heading">Inside the Playbook</h2>
+
+                    <p>Explore the five basketball positions and see where each
+                        player may be positioned during an offensive possession.</p>
+
+                    <div class="era-grid">
+
+                        <figure class="era-card">
+                            <a href="#lightbox-starting-five">
+                                <img src="images/bball.PNG"
+                                    alt="Basketball court showing all five player positions highlighted in orange"
+                                    loading="lazy">
+                            </a>
+                            <figcaption>The Starting Five</figcaption>
+                        </figure>
+
+                        <figure class="era-card">
+                            <a href="#lightbox-pg">
+                                <img src="images/bball_pg.PNG"
+                                    alt="Basketball court with the point guard highlighted in orange" loading="lazy">
+                            </a>
+                            <figcaption>Point Guard — The Floor General</figcaption>
+                        </figure>
+
+                        <figure class="era-card">
+                            <a href="#lightbox-sg">
+                                <img src="images/bball_sg.PNG"
+                                    alt="Basketball court with the shooting guard highlighted in orange" loading="lazy">
+                            </a>
+                            <figcaption>Shooting Guard — The Scorer</figcaption>
+                        </figure>
+
+                        <figure class="era-card">
+                            <a href="#lightbox-sf">
+                                <img src="images/bball_sf.PNG"
+                                    alt="Basketball court with the small forward highlighted in orange" loading="lazy">
+                            </a>
+                            <figcaption>Small Forward — The Versatile Player</figcaption>
+                        </figure>
+
+                        <figure class="era-card">
+                            <a href="#lightbox-pf">
+                                <img src="images/bball_pf.PNG"
+                                    alt="Basketball court with the power forward highlighted in orange" loading="lazy">
+                            </a>
+                            <figcaption>Power Forward — The Inside Presence</figcaption>
+                        </figure>
+
+                        <figure class="era-card">
+                            <a href="#lightbox-c">
+                                <img src="images/bball_c.PNG"
+                                    alt="Basketball court with the center highlighted in orange" loading="lazy">
+                            </a>
+                            <figcaption>Center — The Rim Protector</figcaption>
+                        </figure>
+
+                    </div>
+                    <!-- Ordered and unordered lists explaining basketball fundamentals -->
+                    <div class="playbook-lists">
+
+                        <section class="playbook-list">
+                            <h3>Basketball Position Numbers</h3>
+                            <ol>
+                                <li>Point Guard (PG)</li>
+                                <li>Shooting Guard (SG)</li>
+                                <li>Small Forward (SF)</li>
+                                <li>Power Forward (PF)</li>
+                                <li>Center (C)</li>
+                            </ol>
+                        </section>
+
+                        <section class="playbook-list">
+                            <h3>Essential Basketball Skills</h3>
+                            <ul>
+                                <li>Ball handling</li>
+                                <li>Shooting</li>
+                                <li>Passing</li>
+                                <li>Rebounding</li>
+                                <li>Defense</li>
+                            </ul>
+                        </section>
+
+                    </div>
+                    <!-- Enlarged views of my original PowerPoint graphics -->
+
+                    <div class="lightbox" id="lightbox-starting-five">
+                        <a href="#playbook-heading" class="lightbox-close" aria-label="Close enlarged image">&times;</a>
+                        <img src="images/bball.PNG" alt="Basketball court showing the starting five">
+                    </div>
+
+                    <div class="lightbox" id="lightbox-pg">
+                        <a href="#playbook-heading" class="lightbox-close" aria-label="Close enlarged image">&times;</a>
+                        <img src="images/bball_pg.PNG" alt="Basketball court highlighting the point guard">
+                    </div>
+
+                    <div class="lightbox" id="lightbox-sg">
+                        <a href="#playbook-heading" class="lightbox-close" aria-label="Close enlarged image">&times;</a>
+                        <img src="images/bball_sg.PNG" alt="Basketball court highlighting the shooting guard">
+                    </div>
+
+                    <div class="lightbox" id="lightbox-sf">
+                        <a href="#playbook-heading" class="lightbox-close" aria-label="Close enlarged image">&times;</a>
+                        <img src="images/bball_sf.PNG" alt="Basketball court highlighting the small forward">
+                    </div>
+
+                    <div class="lightbox" id="lightbox-pf">
+                        <a href="#playbook-heading" class="lightbox-close" aria-label="Close enlarged image">&times;</a>
+                        <img src="images/bball_pf.PNG" alt="Basketball court highlighting the power forward">
+                    </div>
+
+                    <div class="lightbox" id="lightbox-c">
+                        <a href="#playbook-heading" class="lightbox-close" aria-label="Close enlarged image">&times;</a>
+                        <img src="images/bball_c.PNG" alt="Basketball court highlighting the center">
+                    </div>
+
+                </section>
+
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer adapted from the professor's Finished Site -->
+    <footer class="site-footer">
+        <div class="container footer__grid">
+
+            <div class="footer__brand stack">
+                <a href="index.html" class="logo footer__logo">
+                    The Hoop Headquarters
+                </a>
+                <p>Learn the game. Love the game.</p>
+            </div>
+
+            <nav class="footer__links" aria-label="Footer navigation">
+                <p class="footer__heading">Explore</p>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="media.html">Media</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+
+        </div>
+
+        <div class="container footer__bottom">
+            <!-- AI-assisted: ChatGPT (OpenAI), December 7, 2026.
+     Prompt summary: Address instructor feedback.
+     Added my name to the footer to match the
+     author credit on the Media page.
+     See citation 27 in citations.txt. -->
+            <p>&copy; 2026 The Hoop Headquarters | Charles Payne | ITD 110</p>
+            <a href="#" class="to-top" aria-label="Back to top">
+                <span aria-hidden="true">&uarr;</span>
+            </a>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>

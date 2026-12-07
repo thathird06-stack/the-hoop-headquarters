@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Contact | The Hoop Headquarters</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- Capstone homepage adapted from the CSS Design Template -->
+    <header class="site-header">
+        <div class="container site-header__inner">
+
+            <a href="index.html" class="logo">
+                <span class="logo__text">The Hoop Headquarters</span>
+            </a>
+
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav"
+                aria-label="Open menu">
+                <span class="menu-toggle__bar"></span>
+                <span class="menu-toggle__bar"></span>
+            </button>
+
+            <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+                <ul class="cluster">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="media.html">Media</a></li>
+                    <li><a href="contact.html" aria-current="page">Contact</a></li>
+                </ul>
+            </nav>
+
+        </div>
+    </header>
+
+    <main>
+        <div class="container section">
+            <h1>Connect With the Game</h1>
+            <p class="lead">Have a question about basketball or want to learn more about the game? I'd love to hear from
+                you.</p>
+
+            <h2>What You Can Learn</h2>
+            <!-- AI-assisted: ChatGPT (OpenAI), December 6, 2026.
+     Prompt summary: Help me develop an interactive
+     Contact page that matches my existing website design.
+     Reuses the About page accordion styling and HTML
+     details and summary elements to explain basketball
+     rules, player positions, and basketball IQ.
+     See citation 20 in citations.txt. -->
+            <div class="terms-accordion">
+
+                <details class="term-item">
+                    <summary>Understanding the Game</summary>
+                    <p>Basketball is more than just putting the ball in the hoop. Understanding the rules, fouls, and
+                        how
+                        the game is played can make it a lot more enjoyable to watch and play.</p>
+                </details>
+
+                <details class="term-item">
+                    <summary>Knowing Your Position</summary>
+                    <p>Every player has a role on the court. From the point guard running the offense to the center
+                        protecting the paint, each position brings something different to the team.</p>
+                </details>
+
+                <details class="term-item">
+                    <summary>Building Your Basketball IQ</summary>
+                    <p>Being good at basketball isn't just about scoring. Knowing when to pass, how to move without the
+                        ball, and how to play defense is just as important.</p>
+                </details>
+
+            </div>
+            <h2>Let's Talk Basketball</h2>
+            <p>Have a question, a suggestion, or something you'd like to see added to the site? Let me know!</p>
+            <p>All fields are required. Once your message is submitted, you'll receive a confirmation.</p>
+            <!-- AI-assisted: ChatGPT (OpenAI), December 6, 2026.
+     Prompt summary: Help me create a working contact
+     form with required fields and submission confirmation.
+     Replaced the mailto form with Formspree and added
+     required fields, accessible labels, email validation,
+     and autocomplete attributes.
+     See citations 21 and 22 in citations.txt. -->
+            <form action="https://formspree.io/f/xpprzogq" method="POST">
+
+                <label for="name">Name (required):</label>
+                <input type="text" id="name" name="name" required autocomplete="name">
+
+                <label for="email">Email (required):</label>
+                <input type="email" id="email" name="email" required autocomplete="email">
+
+                <label for="question">Your Message (required):</label>
+                <textarea id="question" name="message" rows="5" required></textarea>
+
+                <button type="submit">Send Message</button>
+
+            </form>
+
+        </div>
+    </main>
+
+
+    <!-- Footer adapted from the professor's Finished Site -->
+    <footer class="site-footer">
+        <div class="container footer__grid">
+
+            <div class="footer__brand stack">
+                <a href="index.html" class="logo footer__logo">
+                    The Hoop Headquarters
+                </a>
+                <p>Learn the game. Love the game.</p>
+            </div>
+
+            <nav class="footer__links" aria-label="Footer navigation">
+                <p class="footer__heading">Explore</p>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="media.html">Media</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+
+        </div>
+
+        <div class="container footer__bottom">
+            <!-- AI-assisted: ChatGPT (OpenAI), December 7, 2026.
+     Prompt summary: Address instructor feedback.
+     Added my name to the footer to match the
+     author credit on the Media page.
+     See citation 27 in citations.txt. -->
+            <p>&copy; 2026 The Hoop Headquarters | Charles Payne | ITD 110</p>
+            <a href="#" class="to-top" aria-label="Back to top">
+                <span aria-hidden="true">&uarr;</span>
+            </a>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>

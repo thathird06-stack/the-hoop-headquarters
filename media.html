@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Media | The Hoop Headquarters</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- Capstone homepage adapted from the CSS Design Template -->
+    <header class="site-header">
+        <div class="container site-header__inner">
+
+            <a href="index.html" class="logo">
+                <span class="logo__text">The Hoop Headquarters</span>
+            </a>
+
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav"
+                aria-label="Open menu">
+                <span class="menu-toggle__bar"></span>
+                <span class="menu-toggle__bar"></span>
+            </button>
+
+            <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+                <ul class="cluster">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="media.html" aria-current="page">Media</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+
+        </div>
+    </header>
+
+
+
+    <main>
+        <section class="section">
+            <div class="container">
+                <h1>Basketball Skills and Media</h1>
+                <p class="lead">Learn the fundamentals of basketball through instructional videos.</p>
+                <!-- AI-assisted: ChatGPT (OpenAI), December 4, 2026.
+     Prompt summary: Help me add my original video
+     to the Media page and add closed captions
+     using my recorded transcript.
+     The video controls allow visitors to play,
+     pause, and adjust the video. The track element
+     connects the closed caption file.
+     The video and narration were created by me.
+     See citations 16 and 17 in citations.txt. -->
+                <section class="featured-video">
+                    <h2>The Starting Five</h2>
+
+                    <p>Learn about the five traditional basketball positions
+                        and the responsibilities of each player on the court.</p>
+
+                    <video controls preload="metadata" aria-label="The Starting Five basketball positions">
+                        <source src="media/basketball_positions.mp4" type="video/mp4">
+                        <track src="media/basketball_positions.vtt" kind="captions" srclang="en" label="English"
+                            default>
+                        Your browser does not support HTML5 video.
+                    </video>
+
+                    <p>Original video created and narrated by Charles Payne.</p>
+                </section>
+                <!-- AI-assisted: ChatGPT (OpenAI), December 4, 2026.
+     Prompt summary: Add my basketball court image
+     and make it enlarge when clicked, like the
+     pictures on my Gallery page.
+     Reuses the existing gallery and lightbox styling.
+     The basketball court graphic was created by me
+     using Microsoft PowerPoint.
+     See citations 13 and 18 in citations.txt. -->
+                <section class="history-gallery">
+                    <h2 id="court-heading">Explore the Court</h2>
+
+                    <p>Select the image below to enlarge the basketball court
+                        and review the five player positions.</p>
+
+                    <div class="era-grid">
+                        <figure class="era-card">
+                            <a href="#lightbox-media-court" id="court-preview">
+                                <img src="images/bball.PNG"
+                                    alt="Basketball court showing all five player positions highlighted in orange"
+                                    loading="lazy">
+                            </a>
+                            <figcaption>The Starting Five — Court Layout</figcaption>
+                        </figure>
+                    </div>
+
+                    <div class="lightbox" id="lightbox-media-court">
+                        <a href="#court-preview" class="lightbox-close" aria-label="Close enlarged image">&times;</a>
+                        <img src="images/bball.PNG" alt="Basketball court showing all five player positions">
+                    </div>
+                </section>
+                <!-- AI-assisted: ChatGPT (OpenAI), December 4, 2026.
+     Prompt summary: Help me add ordered and unordered
+     lists that relate to basketball.
+     The ordered list shows the recommended learning
+     order, and the unordered list shows the equipment
+     needed to practice basketball.
+     See citation 18 in citations.txt. -->
+                <section class="media-guide">
+                    <h2>Getting Started</h2>
+
+                    <h3>Recommended Learning Order</h3>
+                    <ol>
+                        <li>Learn the five basketball positions.</li>
+                        <li>Practice dribbling and ball control.</li>
+                        <li>Develop proper shooting and passing techniques.</li>
+                        <li>Practice defensive positioning and footwork.</li>
+                    </ol>
+
+                    <h3>What You'll Need</h3>
+                    <ul>
+                        <li>A basketball</li>
+                        <li>A basketball court or practice area</li>
+                        <li>Comfortable athletic shoes</li>
+                        <li>Water to stay hydrated</li>
+                    </ul>
+                </section>
+                <!-- AI-assisted: ChatGPT (OpenAI), December 7, 2026.
+     Prompt: Find them for me.
+     Replaced general YouTube search links with
+     specific instructional videos based on instructor
+     feedback. Added direct video links and creator
+     credits for all four basketball skill cards.
+     See citations 23 through 27 in citations.txt. -->
+                <div class="video-grid">
+                    <article class="video-card">
+                        <h2>Dribbling</h2>
+                        <p>Learn how to control the basketball while moving.</p>
+                        <a href="https://www.youtube.com/watch?v=BnvGa0I8bMc" target="_blank" rel="noopener noreferrer">
+                            Watch Fundamentals of Dribbling
+                        </a>
+                        <p>Video credit: Jr. NBA / Jr. WNBA, featuring Isiah Thomas.</p>
+                    </article>
+
+                    <article class="video-card">
+                        <h2>Shooting</h2>
+                        <p>Learn proper shooting techniques and follow-through.</p>
+                        <a href="https://jr.nba.com/video/fundamentals-of-shooting/" target="_blank"
+                            rel="noopener noreferrer">
+                            Watch Fundamentals of Shooting
+                        </a>
+                        <p>Video credit: Jr. NBA, featuring Allan Houston.</p>
+                    </article>
+
+                    <article class="video-card">
+                        <h2>Passing</h2>
+                        <p>Learn chest passes, bounce passes, and teamwork.</p>
+                        <a href="https://www.sikana.tv/en/sport/learn-to-play-basketball/learn-how-two-handed-pass"
+                            target="_blank" rel="noopener noreferrer">
+                            Watch Chest and Bounce Passing Techniques
+                        </a>
+                        <p>Video credit: Sikana Education.</p>
+                    </article>
+
+                    <article class="video-card">
+                        <h2>Defense</h2>
+                        <p>Learn defensive positioning and footwork.</p>
+                        <a href="https://www.youtube.com/watch?v=4A6KqSJX8Ek" target="_blank" rel="noopener noreferrer">
+                            Watch Fundamentals of a Defensive Stance
+                        </a>
+                        <p>Video credit: Jr. NBA / Jr. WNBA, featuring Darren Erman.</p>
+                    </article>
+                </div>
+
+
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer adapted from the professor's Finished Site -->
+    <footer class="site-footer">
+        <div class="container footer__grid">
+
+            <div class="footer__brand stack">
+                <a href="index.html" class="logo footer__logo">
+                    The Hoop Headquarters
+                </a>
+                <p>Learn the game. Love the game.</p>
+            </div>
+
+            <nav class="footer__links" aria-label="Footer navigation">
+                <p class="footer__heading">Explore</p>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="media.html">Media</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+
+        </div>
+
+        <div class="container footer__bottom">
+            <!-- AI-assisted: ChatGPT (OpenAI), December 7, 2026.
+     Prompt summary: Address instructor feedback.
+     Added my name to the footer to match the
+     author credit on the Media page.
+     See citation 27 in citations.txt. -->
+            <p>&copy; 2026 The Hoop Headquarters | Charles Payne | ITD 110</p>
+            <a href="#" class="to-top" aria-label="Back to top">
+                <span aria-hidden="true">&uarr;</span>
+            </a>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
