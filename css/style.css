@@ -1,0 +1,1298 @@
+/* Capstone styles adapted from the CSS Design Template */
+:root {
+    --color-bg: #F7F7F5;
+    --color-text: #202124;
+    --color-muted: #414850;
+    --color-accent: #8A2F08;
+    --color-dark: #17212B;
+    --color-on-dark: #FFFFFF;
+    --color-tint: #FFFFFF;
+
+    --font-heading: Georgia, serif;
+    --font-main: Verdana, sans-serif;
+
+    --space-xs: 8px;
+    --space-sm: 16px;
+    --space-md: 32px;
+    --space-lg: 48px;
+
+    --width-content: 1120px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: var(--font-main);
+    font-size: 16px;
+    line-height: 1.6;
+    color: var(--color-text);
+    background: var(--color-bg);
+}
+
+h1,
+h2,
+h3 {
+    font-family: var(--font-heading);
+    line-height: 1.3;
+}
+
+a {
+    color: var(--color-accent);
+}
+
+.container {
+    width: 100%;
+    max-width: var(--width-content);
+    margin-inline: auto;
+}
+
+.site-header {
+    background: var(--color-dark);
+    padding: var(--space-sm) 24px;
+}
+
+.site-header__inner,
+.cluster {
+    display: flex;
+    align-items: center;
+    gap: var(--space-sm);
+    flex-wrap: wrap;
+}
+
+.site-header__inner {
+    justify-content: space-between;
+}
+
+.site-header a {
+    color: white;
+}
+
+.cluster {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.section {
+    padding: var(--space-lg) 24px;
+}
+
+.section--dark {
+    background: var(--color-dark);
+    color: white;
+}
+
+.section--tinted {
+    background: var(--color-tint);
+}
+
+.center {
+    text-align: center;
+}
+
+.container--narrow {
+    max-width: 640px;
+}
+
+.hero {
+    min-height: 60vh;
+    display: grid;
+    place-items: center;
+    background-image:
+        linear-gradient(rgba(0, 20, 55, 0.65), rgba(0, 20, 55, 0.65)),
+        url("../images/basketball-hero.png");
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+/* This link helps visitors explore each of the basketball lessons. */
+.hero__button {
+    display: inline-block;
+    background-color: #FF6B00;
+    color: #000000;
+    padding: 16px 32px;
+    border-radius: 12px;
+    font-weight: 700;
+    text-decoration: none;
+    margin-top: 24px;
+}
+
+.hero__button:hover,
+.hero__button:focus-visible {
+    background-color: #C54D00;
+}
+
+/* Keeps the hero text together and makes it easier to read. */
+.hero__content {
+    width: 100%;
+    max-width: 850px;
+    text-align: left;
+    padding: 48px 32px;
+}
+
+/* Makes the homepage title the main focus. */
+.hero h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(40px, 5vw, 64px);
+    font-weight: 700;
+    line-height: 1.2;
+    margin: 16px 0;
+    color: #FFFFFF;
+}
+
+/* Gives the introductory text comfortable spacing. */
+.hero .lead {
+    font-family: Verdana, sans-serif;
+    font-size: 20px;
+    line-height: 1.6;
+    margin-bottom: 16px;
+}
+/* Arranges the three learning cards in columns. */
+.learning-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    margin-top: 32px;
+}
+
+/* Gives each learning card the same appearance. */
+.learning-card {
+    display: block;
+    background-color: #17212B;
+    color: #FFFFFF;
+    padding: 32px;
+    border-radius: 12px;
+    text-decoration: none;
+    transition: transform 0.2s ease;
+}
+
+.learning-card h3 {
+    color: #FFFFFF;
+    margin-bottom: 16px;
+}
+
+.learning-card p {
+    color: #FFFFFF;
+    line-height: 1.6;
+}
+
+.learning-card span {
+    display: inline-block;
+    margin-top: 24px;
+    color: #FFB366;
+    font-weight: 700;
+}
+.learning-card__image {
+    display: block;
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 24px;
+}
+
+/* Shows visitors which card they are selecting. */
+.learning-card:hover,
+.learning-card:focus-visible {
+    transform: translateY(-5px);
+    outline: 3px solid #FF6B00;
+    outline-offset: 3px;
+}
+
+.eyebrow {
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.site-footer {
+    padding: var(--space-lg) 24px;
+    background: #17212B;
+}
+
+a:focus-visible {
+    outline: 3px solid #D97736;
+    outline-offset: 4px;
+}
+
+@media (max-width: 767px) {
+    .section {
+        padding-inline: 16px;
+    }
+}
+
+
+/* Contact form styling */
+form {
+    display: grid;
+    gap: 16px;
+    max-width: 600px;
+}
+
+label {
+    font-weight: 700;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 12px;
+    font-family: var(--font-main);
+    font-size: 16px;
+    border: 1px solid var(--color-muted);
+    border-radius: 4px;
+}
+
+button {
+    padding: 12px 24px;
+    background: var(--color-accent);
+    color: white;
+    font-family: var(--font-heading);
+    font-size: 16px;
+    font-weight: 700;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background: var(--color-dark);
+}
+
+input:focus-visible,
+textarea:focus-visible,
+button:focus-visible {
+    outline: 3px solid var(--color-accent);
+    outline-offset: 3px;
+}
+
+
+/* Basketball position cards */
+.position-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 24px;
+    margin-top: 32px;
+}
+
+.position-card {
+    background: white;
+    padding: 24px;
+    border: 2px solid #D8D8D8;
+    border-radius: 8px;
+    transition: border-color 0.2s;
+}
+
+.position-card:hover {
+    border-color: var(--color-accent);
+}
+
+.position-card h3 {
+    color: var(--color-accent);
+}
+
+
+/* Interactive basketball position cards */
+.position-card summary {
+    font-family: var(--font-heading);
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--color-accent);
+    cursor: pointer;
+}
+
+.position-card summary:focus-visible {
+    outline: 3px solid var(--color-accent);
+    outline-offset: 4px;
+}
+
+.position-card[open] {
+    border-color: var(--color-accent);
+}
+
+.position-card p {
+    margin-top: 16px;
+}
+
+/* Original simplified basketball court illustration */
+.court-figure {
+    max-width: 700px;
+    margin: 24px auto;
+}
+
+.court-figure svg {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.court-figure figcaption {
+    margin-top: 8px;
+    text-align: center;
+    color: var(--color-muted);
+}
+
+
+/* Basketball instructional media cards */
+.video-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 24px;
+    margin-top: 32px;
+}
+
+.video-card {
+    background: white;
+    padding: 24px;
+    border: 2px solid #D8D8D8;
+    border-radius: 8px;
+}
+
+.video-card:hover {
+    border-color: var(--color-accent);
+}
+
+.video-card h2 {
+    color: var(--color-accent);
+    font-size: 24px;
+}
+
+.video-card a {
+    font-weight: 700;
+    text-decoration: underline;
+}
+
+
+/* Basketball terminology list */
+.basketball-terms {
+    padding-left: 24px;
+    margin-top: 16px;
+}
+
+.basketball-terms li {
+    margin-bottom: 12px;
+}
+
+
+/* Navigation hover and active page styling */
+.site-header a {
+    text-decoration: none;
+}
+
+.site-header a:hover {
+    text-decoration: underline;
+}
+
+.site-header a[aria-current="page"] {
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 5px;
+}
+
+/* Responsive navigation */
+@media (max-width: 767px) {
+    .site-header__inner {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .cluster {
+        gap: 12px;
+    }
+}
+
+
+/* Mobile menu adapted from the Finished Site */
+.menu-toggle {
+    display: none;
+    position: relative;
+    width: 44px;
+    height: 44px;
+    border: 0;
+    background: transparent;
+    color: inherit;
+    cursor: pointer;
+}
+
+.menu-toggle__bar {
+    position: absolute;
+    left: 11px;
+    width: 22px;
+    height: 2px;
+    background: currentColor;
+}
+
+.menu-toggle__bar:first-child {
+    top: 17px;
+}
+
+.menu-toggle__bar:last-child {
+    top: 25px;
+}
+
+@media (max-width: 767px) {
+    .menu-toggle {
+        display: block;
+    }
+
+    .site-nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        right: 0;
+        width: min(75%, 300px);
+        padding: 24px;
+        background: #17212B;
+        color: white;
+        z-index: 20;
+    }
+
+    .menu-open .site-nav {
+        display: block;
+    }
+
+    .site-nav .cluster {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .site-header {
+        position: relative;
+    }
+}
+
+
+/* Show the mobile menu button on small screens */
+@media (max-width: 767px) {
+    .site-header .menu-toggle {
+        display: block;
+        flex-shrink: 0;
+        position: relative;
+        width: 44px;
+        height: 44px;
+        background: transparent;
+        border: none;
+        color: white;
+        cursor: pointer;
+    }
+
+    .menu-toggle__bar {
+        position: absolute;
+        left: 11px;
+        width: 22px;
+        height: 2px;
+        background: white;
+    }
+
+    .menu-toggle__bar:first-child {
+        top: 17px;
+    }
+
+    .menu-toggle__bar:last-child {
+        top: 25px;
+    }
+}
+
+
+/* Mobile navigation visibility fix */
+@media (max-width: 767px) {
+    .site-header {
+        position: relative;
+    }
+
+    .site-header .site-nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        right: 0;
+        width: min(85%, 320px);
+        padding: 20px;
+        background: #17212B;
+        color: #ffffff;
+        z-index: 1000;
+    }
+
+    body.menu-open .site-header .site-nav {
+        display: block;
+        visibility: visible;
+        opacity: 1;
+        transform: none;
+    }
+
+    .site-header .site-nav .cluster {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 12px;
+    }
+
+    .site-header .site-nav a {
+        display: block;
+        padding: 10px;
+        color: #ffffff;
+    }
+}
+@media (max-width: 600px) {
+    .hero__content {
+        padding: 32px 16px;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+}
+@media (max-width: 700px) {
+    .learning-grid {
+        grid-template-columns: 1fr;
+    }
+}
+/* Gives the footer a dark background and readable text. */
+footer {
+    width: 100%;
+    background-color: #17212B;
+    color: #FFFFFF;
+    padding: 48px 0;
+}
+
+footer a {
+    color: #FFFFFF;
+}
+
+footer a:hover,
+footer a:focus-visible {
+    color: #FFB366;
+}
+
+footer ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+footer li {
+    margin-bottom: 8px;
+}
+/* Places the website information and navigation side by side. */
+.footer__grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 48px;
+    align-items: start;
+}
+
+/* Keeps the navigation links together. */
+.footer__links ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-top: 16px;
+}
+
+.footer__links li {
+    margin-bottom: 0;
+}
+
+/* Separates the copyright from the main footer information. */
+.footer__bottom {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 32px;
+    padding-top: 16px;
+    border-top: 1px solid #45515C;
+}
+
+/* Stacks the footer columns on smaller screens. */
+@media (max-width: 600px) {
+    .footer__grid {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .footer__links ul {
+        gap: 12px;
+    }
+}
+
+/* AI-assisted: ChatGPT (OpenAI), November 23, 2026.
+   Creates a bouncing basketball cursor. */
+
+.basketball-cursor {
+    position: fixed; /* Positions the ball within the browser window. */
+    pointer-events: none; /* Prevents the ball from blocking clicks. */
+    z-index: 9999; /* Keeps the ball above other website content. */
+    display: none; /* Hides the ball until a card button is hovered. */
+    font-size: 28px; /* Controls the size of the basketball. */
+    animation: ball-bounce 0.6s infinite alternate; /* Repeats the bouncing motion. */
+}
+
+@keyframes ball-bounce {
+    from {
+        transform: translateY(-15px); /* Moves the ball upward. */
+    }
+    to {
+        transform: translateY(5px); /* Moves the ball downward. */
+    }
+}
+/* AI-assisted: ChatGPT (OpenAI), November 23, 2026.
+   Arranges my introduction and profile picture. */
+
+/* Creates the two-column introduction layout. */
+.about-intro {
+    display: grid; /* Uses a grid layout. */
+    grid-template-columns: 1fr 1fr; /* Creates two equal columns. */
+    align-items: center; /* Aligns the text and picture vertically. */
+    gap: 48px; /* Adds space between the columns. */
+}
+
+/* Controls the size and appearance of my picture. */
+.about-profile {
+    display: block; /* Displays the picture as a block. */
+    width: 100%; /* Allows the picture to shrink. */
+    max-width: 350px; /* Prevents the picture from becoming too large. */
+    height: auto; /* Maintains the original proportions. */
+    border-radius: 12px; /* Rounds the corners. */
+    margin-inline: auto; /* Centers the picture in its column. */
+}
+
+/* Adjusts the layout for mobile devices. */
+@media (max-width: 767px) {
+    .about-intro {
+        grid-template-columns: 1fr; /* Stacks the text and picture. */
+        gap: 24px; /* Reduces spacing on smaller screens. */
+    }
+}
+
+/* Styles the personal introduction on the About page. */
+.about-intro__text h1 {
+    font-size: 40px; /* Makes the main heading larger. */
+    margin-bottom: 24px; /* Adds space below the heading. */
+}
+
+.about-intro__text p {
+    line-height: 1.8; /* Adds space between lines for easier reading. */
+    margin-bottom: 16px; /* Separates each paragraph. */
+}
+
+.about-intro__text .eyebrow {
+    color: #FFB366; /* Makes the introductory label orange. */
+    letter-spacing: 2px; /* Adds space between the letters. */
+}
+
+.about-profile {
+    border: 3px solid #FFB366; /* Adds an orange border around my picture. */
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3); /* Adds a shadow behind my picture. */
+}
+
+/* =========================================================
+   ABOUT PAGE - BASKETBALL INFORMATION CARDS
+   AI-assisted: ChatGPT (OpenAI), November 23, 2026.
+   ========================================================= */
+
+/* Arranges the three cards into equal columns. */
+.about-grid {
+    display: grid; /* Uses a grid layout. */
+    grid-template-columns: repeat(3, 1fr); /* Creates three equal columns. */
+    gap: 16px; /* Adds space between the cards. */
+    margin-block: 32px; /* Adds space above and below the cards. */
+}
+
+/* Matches the colors and appearance of the homepage cards. */
+.about-card {
+    background: #17212B; /* Gives the cards a navy background. */
+    color: #FFFFFF; /* Makes the text white. */
+    padding: 24px; /* Adds space inside each card. */
+    border-radius: 12px; /* Rounds the corners. */
+    border-bottom: 4px solid #FFB366; /* Adds an orange bottom border. */
+}
+
+/* Controls the size and spacing of the card icons. */
+.about-card__icon {
+    display: block; /* Places the icon on its own line. */
+    font-size: 32px; /* Controls the size of the icon. */
+    margin-bottom: 16px; /* Adds space below the icon. */
+}
+
+/* Adds orange headings to the cards. */
+.about-card h3 {
+    color: #FFB366; /* Makes the headings orange. */
+    margin-bottom: 16px; /* Separates the headings from the paragraphs. */
+}
+
+/* Improves readability inside the cards. */
+.about-card p {
+    line-height: 1.6; /* Adds space between lines of text. */
+    margin-bottom: 0; /* Removes extra space below the paragraph. */
+}
+
+/* Removes default bullets from the terminology list. */
+.basketball-terms {
+    list-style: none; /* Removes the bullet points. */
+    padding: 0; /* Removes the default inside spacing. */
+    margin-block: 16px 32px; /* Adds space above and below the list. */
+    display: grid; /* Uses a grid to organize the terms. */
+    gap: 8px; /* Adds space between each term. */
+}
+
+/* Gives each basketball term its own box. */
+.basketball-terms li {
+    background: #FFFFFF; /* Gives each box a white background. */
+    color: #202124; /* Makes the text dark. */
+    padding: 16px; /* Adds space inside each box. */
+    border: 1px solid #DDDDDD; /* Adds a light gray border. */
+    border-left: 4px solid #8A2F08; /* Adds a dark orange left border. */
+    border-radius: 8px; /* Rounds the corners. */
+}
+
+/* Highlights each basketball term. */
+.basketball-terms strong {
+    color: #8A2F08; /* Makes the bold terms dark orange. */
+}
+
+/* Stacks the cards vertically on mobile devices. */
+@media (max-width: 767px) {
+    .about-grid {
+        grid-template-columns: 1fr; /* Displays one card per row. */
+    }
+}
+/* Styles the basketball fundamentals section heading. */
+.about-section-heading {
+    text-align: center; /* Centers the heading and introduction. */
+    margin-bottom: 32px; /* Adds space below the heading section. */
+}
+
+/* Adds the orange introductory label. */
+.about-section-heading .eyebrow {
+    color: #8A2F08; /* Makes the label dark orange. */
+    font-weight: 700; /* Makes the label bold. */
+    letter-spacing: 2px; /* Adds space between letters. */
+    margin-bottom: 8px; /* Adds space below the label. */
+}
+
+/* Makes the section heading stand out. */
+.about-section-heading h2 {
+    font-size: 32px; /* Controls the heading size. */
+    margin-bottom: 16px; /* Adds space below the heading. */
+}
+
+/* Creates the orange accent underneath the heading. */
+.about-section-heading h2::after {
+    content: ""; /* Creates an empty decorative element. */
+    display: block; /* Places the accent on its own line. */
+    width: 64px; /* Controls the length of the accent. */
+    height: 4px; /* Controls the thickness of the accent. */
+    background-color: #8A2F08; /* Makes the accent dark orange. */
+    border-radius: 4px; /* Rounds the ends of the accent. */
+    margin: 16px auto; /* Centers the accent and adds spacing. */
+}
+
+/* Centers the introductory paragraph. */
+.about-section-heading .lead {
+    max-width: 650px; /* Prevents the paragraph from becoming too wide. */
+    margin-inline: auto; /* Centers the paragraph. */
+    color: #414850; /* Gives the paragraph a dark gray color. */
+}
+/* =========================================================
+   ABOUT PAGE - INTERACTIVE BASKETBALL TERMINOLOGY
+   AI-assisted: ChatGPT (OpenAI), November 23, 2026.
+   ========================================================= */
+
+/* Styles the terminology section heading. */
+.about-section-heading h3 {
+    font-size: 32px; /* Controls the heading size. */
+    margin-bottom: 16px; /* Adds space below the heading. */
+}
+
+/* Adds the orange accent below the heading. */
+.about-section-heading h3::after {
+    content: ""; /* Creates an empty decorative element. */
+    display: block; /* Places the accent on its own line. */
+    width: 64px; /* Controls the length of the accent. */
+    height: 4px; /* Controls the thickness of the accent. */
+    background-color: #8A2F08; /* Makes the accent dark orange. */
+    border-radius: 4px; /* Rounds the ends of the accent. */
+    margin: 16px auto; /* Centers the accent and adds spacing. */
+}
+
+/* Controls the spacing between each term. */
+.terms-accordion {
+    display: grid; /* Organizes the terms into a grid. */
+    gap: 8px; /* Adds space between each term. */
+    margin-bottom: 32px; /* Adds space below the accordion. */
+}
+
+/* Matches the navy background of the information cards. */
+.term-item {
+    background-color: #17212B; /* Gives each term a navy background. */
+    color: #FFFFFF; /* Makes the text white. */
+    border-radius: 8px; /* Rounds the corners. */
+}
+
+/* Styles the clickable basketball terms. */
+.term-item summary {
+    display: flex; /* Places the term and symbol in a row. */
+    justify-content: space-between; /* Separates the term and symbol. */
+    align-items: center; /* Aligns the term and symbol vertically. */
+    padding: 16px 24px; /* Adds space inside the clickable area. */
+    font-weight: 700; /* Makes the term bold. */
+    cursor: pointer; /* Shows visitors that the term is clickable. */
+    list-style: none; /* Removes the default list marker. */
+}
+
+/* Removes the browser's default arrow. */
+.term-item summary::-webkit-details-marker {
+    display: none; /* Hides the default marker in supported browsers. */
+}
+
+/* Displays an orange plus sign when closed. */
+.term-item summary::after {
+    content: "+"; /* Adds a plus sign to the closed term. */
+    color: #FFB366; /* Makes the plus sign orange. */
+    font-size: 24px; /* Controls the size of the symbol. */
+}
+
+/* Changes the plus sign to a minus sign when opened. */
+.term-item[open] summary::after {
+    content: "−"; /* Shows a minus sign when the definition is open. */
+}
+
+/* Highlights the selected term. */
+.term-item summary:hover,
+.term-item[open] summary {
+    color: #FFB366; /* Makes hovered or expanded terms orange. */
+}
+
+/* Provides a visible outline for keyboard navigation. */
+.term-item summary:focus-visible {
+    outline: 3px solid #FFB366; /* Highlights the term during keyboard navigation. */
+    outline-offset: 3px; /* Adds space between the outline and the term. */
+    border-radius: 8px; /* Rounds the corners of the outline. */
+}
+
+/* Styles the expanded definition. */
+.term-item p {
+    color: #FFFFFF; /* Makes the definition white. */
+    padding: 16px 0; /* Adds space above and below the definition. */
+    margin: 0 24px; /* Adds space on both sides. */
+    border-top: 1px solid #687583; /* Separates the term from its definition. */
+    line-height: 1.6; /* Makes the definition easier to read. */
+}
+
+/* =========================================================
+   ABOUT PAGE - ADDITIONAL RESOURCES
+   AI-assisted: ChatGPT (OpenAI), November 23, 2026.
+   ========================================================= */
+
+/* Reduces spacing above the supplementary section. */
+.about-resources {
+    background-color: #F7F7F5; /* Matches the main page background. */
+    padding-top: 0; /* Removes extra space above the section. */
+}
+
+/* Creates two columns with a subtle dividing line. */
+.resources-grid {
+    display: grid; /* Uses a grid layout. */
+    grid-template-columns: repeat(2, 1fr); /* Creates two equal columns. */
+    gap: 32px; /* Adds space between the columns. */
+    border-top: 1px solid #D1D5DB; /* Adds a light gray dividing line. */
+    padding-top: 32px; /* Adds space below the dividing line. */
+}
+
+/* Styles the resource and contact headings. */
+.resources-grid h2 {
+    font-family: Verdana, sans-serif; /* Matches the main website font. */
+    font-size: 14px; /* Keeps the headings small. */
+    font-weight: 600; /* Makes the headings slightly bold. */
+    color: #414850; /* Makes the headings dark gray. */
+    margin-bottom: 8px; /* Adds space below the headings. */
+    letter-spacing: 0; /* Keeps the normal spacing between letters. */
+}
+
+/* Styles the supporting text. */
+.resources-grid p {
+    font-size: 14px; /* Keeps the supporting text small. */
+    color: #414850; /* Makes the text dark gray. */
+    margin-bottom: 16px; /* Adds space below each paragraph. */
+}
+
+/* Organizes the resource links into a simple list. */
+.resources-links ul {
+    padding-left: 20px; /* Adds space for the bullet points. */
+    margin: 0; /* Removes extra spacing around the list. */
+}
+
+.resources-links li {
+    margin-bottom: 8px; /* Adds space between each resource link. */
+}
+
+/* Maintains consistent and accessible link colors. */
+.resources-grid a {
+    color: #8A2F08; /* Makes the links dark orange. */
+    font-size: 14px; /* Controls the size of the links. */
+    text-decoration: underline; /* Helps visitors identify clickable links. */
+}
+
+.resources-grid a:hover {
+    color: #17212B; /* Changes the link to navy when hovered over. */
+}
+
+/* Provides visible keyboard focus. */
+.resources-grid a:focus-visible {
+    outline: 3px solid #8A2F08; /* Highlights links during keyboard navigation. */
+    outline-offset: 4px; /* Adds space between the link and outline. */
+}
+
+/* Stacks the columns on smaller screens. */
+@media (max-width: 767px) {
+    .resources-grid {
+        grid-template-columns: 1fr; /* Stacks both sections vertically. */
+        gap: 24px; /* Adds space between the stacked sections. */
+    }
+}
+/* Basketball history gallery */
+.history-gallery {
+    margin-top: 48px;
+}
+
+.era-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+    margin-top: 24px;
+}
+
+.era-card {
+    margin: 0;
+}
+
+.era-card img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+.era-card figcaption {
+    margin-top: 8px;
+    text-align: center;
+    font-weight: 600;
+}
+.era-description {
+    display: block;
+    font-weight: 400;
+    margin-top: 8px;
+    line-height: 1.6;
+}
+/* Responsive gallery layout */
+@media (max-width: 900px) {
+    .era-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .era-grid {
+        grid-template-columns: 1fr;
+    }
+}
+/* Gallery image hover and keyboard focus effects */
+.era-card a {
+    display: block;
+    border-radius: 8px;
+}
+
+.era-card img {
+    transition: transform 0.25s ease,
+                box-shadow 0.25s ease;
+}
+
+.era-card a:hover img,
+.era-card a:focus-visible img {
+    transform: scale(1.03);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+.era-card a:focus-visible {
+    outline: 3px solid #8A2F08;
+    outline-offset: 5px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .era-card img {
+        transition: none;
+    }
+
+    .era-card a:hover img,
+    .era-card a:focus-visible img {
+        transform: none;
+    }
+}
+/* CSS-only gallery lightbox
+   AI-assisted: ChatGPT (OpenAI), November 30, 2026.
+
+   Reconstructed prompt: Is there a way to make
+   the pictures bigger when somebody clicks on
+   them and allow them to click an X to close
+   the enlarged picture?
+
+   Uses the CSS :target selector to display
+   enlarged images without JavaScript.
+
+   See citation 14 in citations.txt. */
+.lightbox {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    background: rgba(0, 0, 0, 0.92);
+    padding: 48px 24px;
+    align-items: center;
+    justify-content: center;
+}
+
+.lightbox:target {
+    display: flex;
+}
+
+.lightbox img {
+    display: block;
+    max-width: 90vw;
+    max-height: 85vh;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    border-radius: 8px;
+}
+
+.lightbox-close {
+    position: absolute;
+    top: 16px;
+    right: 24px;
+    color: #FFFFFF;
+    font-size: 40px;
+    text-decoration: none;
+    line-height: 1;
+    padding: 8px;
+}
+
+.lightbox-close:hover,
+.lightbox-close:focus-visible {
+    color: #F4C27A;
+    outline: 2px solid #F4C27A;
+}
+/* Basketball fundamentals lists */
+.playbook-lists {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 32px;
+    margin-top: 32px;
+}
+
+.playbook-list {
+    padding: 24px;
+    background-color: #FFFFFF;
+    border: 1px solid #D9D9D9;
+    border-top: 4px solid #8A2F08;
+    border-radius: 8px;
+}
+
+.playbook-list h3 {
+    margin-top: 0;
+    margin-bottom: 16px;
+}
+
+.playbook-list ol,
+.playbook-list ul {
+    padding-left: 24px;
+    margin-bottom: 0;
+}
+
+.playbook-list li {
+    margin-bottom: 8px;
+}
+
+/* Stack the lists on smaller screens */
+@media (max-width: 600px) {
+    .playbook-lists {
+        grid-template-columns: 1fr;
+    }
+}
+/* Featured video section
+   AI-assisted: ChatGPT (OpenAI), December 4, 2026.
+   Prompt summary: Help me style my video so it fits
+   on desktop and mobile devices.
+   Controls the video size, spacing, rounded corners,
+   and keyboard focus outline.
+   See citation 17 in citations.txt. */
+.featured-video {
+    margin-bottom: 48px;
+}
+
+.featured-video video {
+    display: block;
+    width: 100%;
+    max-width: 800px;
+    height: auto;
+    margin: 16px auto;
+    border-radius: 8px;
+}
+
+.featured-video video:focus-visible {
+    outline: 3px solid #8A2F08;
+    outline-offset: 4px;
+}
+/* Media learning guide
+   AI-assisted: ChatGPT (OpenAI), December 4, 2026.
+   Prompt summary: Help me style my ordered and
+   unordered lists to match the rest of my website.
+   Controls the spacing and alignment of both lists.
+   See citation 18 in citations.txt. */
+.media-guide {
+    margin-bottom: 32px;
+}
+
+.media-guide ol,
+.media-guide ul {
+    padding-left: 32px;
+    margin-bottom: 16px;
+}
+
+.media-guide li {
+    margin-bottom: 8px;
+    line-height: 1.6;
+}
+/* Media card hover and keyboard focus
+   AI-assisted: ChatGPT (OpenAI), December 4, 2026.
+   Prompt summary: Add hover effects and keyboard
+   focus indicators to my Media page cards.
+   Includes reduced-motion settings for accessibility.
+   See citation 18 in citations.txt. */
+.video-card {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.video-card:hover,
+.video-card:focus-within {
+    transform: translateY(-4px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.video-card a:focus-visible {
+    outline: 3px solid #8A2F08;
+    outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .video-card {
+        transition: none;
+    }
+
+    .video-card:hover,
+    .video-card:focus-within {
+        transform: none;
+    }
+}
+/* Light and dark mode accessibility
+   AI-assisted: ChatGPT (OpenAI), December 4, 2026.
+   Prompt summary: Add a light and dark mode option
+   that works throughout my website.
+   Uses CSS variables to change the background,
+   text, links, cards, and form colors.
+   See citation 19 in citations.txt. */
+
+:root[data-theme="dark"] {
+    color-scheme: dark;
+    --color-bg: #121820;
+    --color-text: #F7F7F5;
+    --color-muted: #D1D5DB;
+    --color-accent: #FFB366;
+    --color-tint: #202C38;
+}
+
+/* Dark mode cards and lists */
+[data-theme="dark"] .position-card,
+[data-theme="dark"] .video-card,
+[data-theme="dark"] .playbook-list,
+[data-theme="dark"] .basketball-terms li {
+    background: var(--color-tint);
+    color: var(--color-text);
+    border-color: #687583;
+}
+
+/* Dark mode supporting text */
+[data-theme="dark"] .basketball-terms strong,
+[data-theme="dark"] .about-section-heading .eyebrow,
+[data-theme="dark"] .resources-grid a {
+    color: var(--color-accent);
+}
+
+[data-theme="dark"] .about-resources {
+    background: var(--color-bg);
+}
+
+[data-theme="dark"] .about-section-heading .lead,
+[data-theme="dark"] .resources-grid h2,
+[data-theme="dark"] .resources-grid p {
+    color: var(--color-muted);
+}
+
+/* Dark mode contact form */
+[data-theme="dark"] input,
+[data-theme="dark"] textarea {
+    background: var(--color-tint);
+    color: var(--color-text);
+}
+
+[data-theme="dark"] form button {
+    background: var(--color-accent);
+    color: #121820;
+}
+
+[data-theme="dark"] form button:hover {
+    background: #FFD0A0;
+}
+
+[data-theme="dark"] .resources-grid a:hover {
+    color: #FFFFFF;
+}
+
+/* Dark mode keyboard focus */
+[data-theme="dark"] :focus-visible {
+    outline: 3px solid #FFB366;
+    outline-offset: 4px;
+}
+
+/* Theme toggle button */
+.theme-toggle {
+    background: transparent;
+    color: #FFFFFF;
+    border: 2px solid #FFB366;
+    border-radius: 8px;
+    padding: 8px 16px;
+    font-family: var(--font-main);
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.theme-toggle:hover {
+    background: #FFB366;
+    color: #17212B;
+}
+
+.theme-toggle:focus-visible {
+    outline: 3px solid #FFFFFF;
+    outline-offset: 4px;
+}
+/* AI-assisted: ChatGPT (OpenAI), December 7, 2026.
+   Prompt summary: Standardize Media page section
+   spacing based on instructor feedback.
+   Uses the existing --space-lg design system variable
+   to maintain consistent spacing between sections.
+   See citation 27 in citations.txt. */
+.featured-video,
+.featured-video + .history-gallery,
+.media-guide {
+    margin-top: 0;
+    margin-bottom: var(--space-lg);
+}
